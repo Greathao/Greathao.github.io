@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Slimmer · 相册瘦身管家</title>
+  <style>
+    :root { --bg:#F5F7FA; --card:#FFFFFF; --text:#0F172A; --muted:#475569; --accent:#2A65BB; --border:#E2E8F0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0B1220; --card:#131D31; --text:#F8FAFC; --muted:#94A3B8; --accent:#5A95EC; --border:#1E2D4A; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Helvetica Neue",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    header { max-width:920px; margin:0 auto; padding:24px 20px; display:flex; align-items:center; justify-content:space-between; }
+    .brand { font-weight:700; font-size:18px; color:var(--text); text-decoration:none; }
+    nav { display:flex; gap:18px; align-items:center; font-size:14px; }
+    nav a { color:var(--muted); text-decoration:none; font-weight:500; }
+    nav a:hover { color:var(--accent); }
+    .lang-btn { border:1px solid var(--border); background:var(--card); color:var(--text); padding:5px 11px; border-radius:999px; font-size:12px; cursor:pointer; }
+    main { max-width:920px; margin:0 auto; padding:24px 20px 64px; }
+    .hero { background:linear-gradient(145deg,#1A4B99,#0D1E42); color:#FFF; border-radius:24px; padding:44px 32px; text-align:center; }
+    .hero h1 { margin:0 0 12px; font-size:32px; letter-spacing:-0.02em; }
+    .hero p { margin:0 auto 24px; max-width:600px; color:rgba(255,255,255,0.84); font-size:16px; }
+    .cta { display:inline-block; background:#FFFFFF; color:#0D1E42; font-weight:700; text-decoration:none; padding:12px 26px; border-radius:999px; font-size:15px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:28px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px; }
+    .card h3 { margin:0 0 8px; font-size:17px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    footer { max-width:920px; margin:0 auto; padding:24px 20px 44px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; font-size:13px; color:var(--muted); }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--accent); }
+    .hidden { display:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><span class="zh">相册瘦身管家</span><span class="en hidden">Photo Slimmer</span></a>
+    <nav>
+      <a href="privacy.html"><span class="zh">隐私政策</span><span class="en hidden">Privacy</span></a>
+      <a href="terms.html"><span class="zh">服务条款</span><span class="en hidden">Terms</span></a>
+      <a href="support.html"><span class="zh">技术支持</span><span class="en hidden">Support</span></a>
+      <button class="lang-btn" id="langBtn">EN / 中文</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="zh">给 iPhone &amp; iPad 留出更多空间</h1>
+      <h1 class="en hidden">Reclaim Storage on iPhone &amp; iPad</h1>
+      <p class="zh">100% 本机离线处理、0 开屏广告。智能整理相似照片、按目标体积无剪裁压缩大视频、高颜值桌面与锁屏存储空间小组件。</p>
+      <p class="en hidden">100% on-device offline privacy with zero ads. Clean duplicate photos, compress videos to exact target sizes, and monitor live storage via Home &amp; Lock Screen widgets.</p>
+      <a class="cta" href="https://apps.apple.com/app/id6743493787" target="_blank" rel="noopener">
+        <span class="zh">前往 App Store 下载</span><span class="en hidden">Download on the App Store</span>
+      </a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3 class="zh">相似与模糊照片智能整理</h3>
+        <h3 class="en hidden">Smart Similar &amp; Blurry Cleanup</h3>
+        <p class="zh">自动分组相似连拍、截图与模糊照片，保留最佳画质；删除先入系统「最近删除」，30 天随时可恢复。</p>
+        <p class="en hidden">Group duplicates, screenshots, and blurry shots automatically. Deleted items stay recoverable in iOS Recently Deleted for 30 days.</p>
+      </div>
+      <div class="card">
+        <h3 class="zh">目标体积视频瘦身</h3>
+        <h3 class="en hidden">Target-Size Video Compression</h3>
+        <p class="zh">不裁剪时长，一键将 4K 大视频压至 20MB 或 50MB 以下，轻松发微信、邮件、WhatsApp 与 Discord。</p>
+        <p class="en hidden">Keep full video duration while cleanly shrinking large clips under 20MB or 50MB for messaging and email.</p>
+      </div>
+      <div class="card">
+        <h3 class="zh">桌面/锁屏小组件 &amp; iPad 适配</h3>
+        <h3 class="en hidden">Storage Widgets &amp; iPad Support</h3>
+        <p class="zh">主屏幕与锁屏实时掌握设备存储余量，一键直达相似清理、大视频与视频压缩；iPhone &amp; iPad 全屏自适应体验。</p>
+        <p class="en hidden">Live Home &amp; Lock Screen storage widgets with 1-tap cleanup shortcuts, plus full adaptive wide-screen layouts on iPad.</p>
+      </div>
+      <div class="card">
+        <h3 class="zh">100% 本机隐私守护</h3>
+        <h3 class="en hidden">100% On-Device Privacy</h3>
+        <p class="zh">所有照片分析、视频压缩、私密空间加密及通讯录/日历整理均在设备本地完成，绝不上传云端服务器。</p>
+        <p class="en hidden">All scanning, compression, private vault encryption, and cleanup happen strictly on your device—nothing is ever uploaded.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2025–2026 Photo Slimmer / 相册瘦身管家</div>
+    <div><a href="mailto:lhjyxxzy@gmail.com">lhjyxxzy@gmail.com</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    let lang = params.get('lang') || ((navigator.language || 'zh').toLowerCase().startsWith('zh') ? 'zh' : 'en');
+    function applyLang() {
+      document.querySelectorAll('.zh').forEach(e => e.classList.toggle('hidden', lang !== 'zh'));
+      document.querySelectorAll('.en').forEach(e => e.classList.toggle('hidden', lang !== 'en'));
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    }
+    document.getElementById('langBtn').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; applyLang(); };
+    applyLang();
+  </script>
+</body>
+</html>

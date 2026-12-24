@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support · 技术支持 — Photo Slimmer</title>
+  <style>
+    :root { --bg:#F5F7FA; --card:#FFFFFF; --text:#0F172A; --muted:#475569; --accent:#2A65BB; --border:#E2E8F0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0B1220; --card:#131D31; --text:#F8FAFC; --muted:#94A3B8; --accent:#5A95EC; --border:#1E2D4A; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    header { max-width:800px; margin:0 auto; padding:22px 20px; display:flex; align-items:center; justify-content:space-between; }
+    header a { color:var(--text); font-weight:700; text-decoration:none; }
+    .lang-btn { border:1px solid var(--border); background:var(--card); color:var(--text); padding:5px 12px; border-radius:999px; font-size:12px; cursor:pointer; }
+    main { max-width:800px; margin:0 auto 56px; padding:32px 26px; background:var(--card); border:1px solid var(--border); border-radius:20px; }
+    h1 { margin-top:0; font-size:26px; }
+    h2 { margin-top:26px; font-size:18px; color:var(--accent); }
+    p, li { color:var(--muted); font-size:15px; }
+    .contact-box { margin-top:24px; padding:20px; border-radius:14px; background:rgba(42,101,187,0.08); border:1px solid rgba(42,101,187,0.20); }
+    .mail-btn { display:inline-block; margin-top:10px; background:var(--accent); color:#FFF; text-decoration:none; font-weight:600; padding:10px 20px; border-radius:10px; font-size:14px; }
+    code { background:rgba(148,163,184,0.18); padding:2px 6px; border-radius:6px; font-size:13px; }
+    .hidden { display:none; }
+    @media (max-width:640px) { main { margin:0 12px 36px; padding:22px 18px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">← Photo Slimmer / 相册瘦身管家</a>
+    <button class="lang-btn" id="langBtn">EN / 中文</button>
+  </header>
+
+  <main>
+    <div class="zh">
+      <h1>技术支持与常见问题</h1>
+
+      <h2>1. 如何添加桌面 / 锁屏存储空间小组件？</h2>
+      <p>长按主屏幕空白处直到图标抖动，点击左上角 <strong>+</strong>，搜索<strong>「相册瘦身管家」</strong>，选择小号或中号存储空间组件点击「添加小组件」。iOS 16 及以上系统还可在自定义锁屏界面添加圆形存储仪表盘组件。</p>
+
+      <h2>2. 误删照片如何找回？</h2>
+      <p>本应用清理的照片和视频均会先进入系统「照片 → 相簿 → 最近删除」中保留 30 天，您可随时在系统相册中一键恢复原图。</p>
+
+      <h2>3. 如何在私密空间找回隐藏的设置入口？</h2>
+      <p>若您开启了「隐藏入口图标」，返回私密空间后轻点左上角返回按钮右侧的空白区域（若同时开启双击则连续轻点两次）即可再次打开空间设置。</p>
+
+      <h2>4. 更换设备如何恢复已购买的 Pro 会员？</h2>
+      <p>请使用原购买的 Apple ID 登录设备，打开应用内「设置 → 恢复购买」或会员页右上角「恢复购买」，系统会自动同步您的年度或永久买断权益。</p>
+
+      <div class="contact-box">
+        <strong>需要人工协助或反馈建议？</strong>
+        <p style="margin:6px 0 0;">我们通常会在 24 小时内通过邮件回复您。联系邮箱：<strong>lhjyxxzy@gmail.com</strong></p>
+        <a class="mail-btn" href="mailto:lhjyxxzy@gmail.com?subject=Photo%20Slimmer%20Support">发送邮件联系支持</a>
+      </div>
+    </div>
+
+    <div class="en hidden">
+      <h1>Support &amp; FAQ</h1>
+
+      <h2>1. How to Add Home Screen &amp; Lock Screen Widgets?</h2>
+      <p>Touch and hold an empty area on your Home Screen until apps jiggle, tap <strong>+</strong>, search <strong>Photo Slimmer</strong>, and choose the Small or Medium Storage widget. On iOS 16+, you can also add the circular storage gauge to your Lock Screen.</p>
+
+      <h2>2. Can I Recover Deleted Photos?</h2>
+      <p>Yes. All cleaned photos and videos move to Apple's <em>Photos → Albums → Recently Deleted</em> for 30 days so you can restore them anytime.</p>
+
+      <h2>3. How to Open Private Space Settings When Entry Icon Is Hidden?</h2>
+      <p>Tap the blank area right next to the top-left Back button inside Private Space (or double-tap if double-tap protection is enabled) to reopen Space Settings.</p>
+
+      <h2>4. How to Restore Pro Purchases on a New Device?</h2>
+      <p>Sign in with the same Apple ID and tap <em>Restore Purchases</em> in Settings or the top-right corner of the Pro upgrade screen.</p>
+
+      <div class="contact-box">
+        <strong>Need Help or Have Feedback?</strong>
+        <p style="margin:6px 0 0;">We typically reply within 24 hours. Email: <strong>lhjyxxzy@gmail.com</strong></p>
+        <a class="mail-btn" href="mailto:lhjyxxzy@gmail.com?subject=Photo%20Slimmer%20Support">Email Support</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    let lang = params.get('lang') || ((navigator.language || 'zh').toLowerCase().startsWith('zh') ? 'zh' : 'en');
+    function applyLang() {
+      document.querySelectorAll('.zh').forEach(e => e.classList.toggle('hidden', lang !== 'zh'));
+      document.querySelectorAll('.en').forEach(e => e.classList.toggle('hidden', lang !== 'en'));
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    }
+    document.getElementById('langBtn').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; applyLang(); };
+    applyLang();
+  </script>
+</body>
+</html>

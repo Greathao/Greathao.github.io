@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ · 技术支持 — XCapture (小白文案提取)</title>
+  <style>
+    :root { --bg:#0B0E18; --card:#13182A; --border:#232C47; --text:#F8FAFC; --muted:#94A3B8; --accent:#818CF8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.72; }
+    .wrap { max-width:800px; margin:0 auto; padding:38px 20px 68px; }
+    .top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:26px; }
+    .top a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px; margin-bottom:18px; }
+    h1 { margin:0 0 8px; font-size:26px; }
+    h2 { margin:22px 0 8px; font-size:16.5px; color:#C7D2FE; }
+    p { color:#CBD5E1; font-size:14.5px; margin:0 0 10px; }
+    .cta { display:inline-block; margin-top:8px; padding:11px 18px; border-radius:12px; background:#4F46E5; color:#fff; text-decoration:none; font-weight:700; font-size:14px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="./">← XCapture Home</a>
+      <div>
+        <a href="./privacy.html" style="margin-right:14px;">Privacy 隐私政策</a>
+        <a href="./terms.html">Terms 使用条款</a>
+      </div>
+    </div>
+
+    <section class="card">
+      <h1>XCapture Support · 技术支持与常见问题</h1>
+      <p>Need help with offline AI models, video transcription, SRT export, or Pro subscriptions? We typically reply within 24 hours.</p>
+      <p>如遇离线 AI 模型下载、视频转文字、SRT 字幕导出或 Pro 会员恢复问题，欢迎随时邮件联系我们：</p>
+      <a class="cta" href="mailto:lhjyxxzy@gmail.com?subject=XCapture%202.0%20Support">Email Support · lhjyxxzy@gmail.com</a>
+    </section>
+
+    <section class="card">
+      <h2>Q1: 离线 Whisper AI 模型下载慢怎么办？ / Slow AI model download?</h2>
+      <p>Open <strong>Engine &amp; Settings → Engine &amp; Whisper Models</strong> and switch the Model Download Server to <strong>HF-Mirror</strong> (recommended in mainland China) or <strong>Global (HuggingFace)</strong>. Once downloaded, transcription runs 100% offline forever.</p>
+      <p>请进入「引擎与设置 → 切换引擎与管理离线模型」，在页面底部将模型下载线路切换为 <strong>中国大陆加速源 (HF-Mirror)</strong>。模型仅需下载一次，之后永久完全离线运行。</p>
+
+      <h2>Q2: 如何在不下载模型时立刻转文字？ / Can I transcribe without downloading a model?</h2>
+      <p>Yes! Switch to <strong>Apple Native Instant Engine</strong> in Engine Settings, or import any video directly before downloading a Whisper model — XCapture automatically runs Apple's chunked on-device recognizer with zero wait.</p>
+
+      <h2>Q3: 换手机或重装后如何恢复 Pro 会员？ / How to restore XCapture Pro?</h2>
+      <p>Open the Upgrade / Pro screen and tap <strong>Restore Purchases (恢复购买)</strong> while signed in with the same Apple ID.</p>
+
+      <h2>Q4: 从 1.x 旧版升级上来，以前提取的文案还在吗？ / Migrating legacy v1.x transcripts?</h2>
+      <p>Go to <strong>Engine &amp; Settings → Import Legacy v1.x Transcripts (导入 1.x 旧版历史文稿)</strong> to bring your older saved texts into the new 2.0 library.</p>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,55 +1,99 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support &amp; FAQ · 技术支持 — XCapture (小白文案提取)</title>
+  <title>关于我们与技术支持 · About &amp; Support — XCapture (小白文案提取)</title>
   <style>
-    :root { --bg:#0B0E18; --card:#13182A; --border:#232C47; --text:#F8FAFC; --muted:#94A3B8; --accent:#818CF8; }
+    :root {
+      --bg:#F2F2F7; --card:#FFFFFF; --border:rgba(60,60,67,0.14);
+      --text:#111827; --muted:#6B7280; --accent:#2F66E8; --accent-soft:rgba(47,102,232,0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:#000000; --card:#1C1C1E; --border:rgba(255,255,255,0.12);
+        --text:#F9FAFB; --muted:#9CA3AF; --accent:#5B92FF; --accent-soft:rgba(91,146,255,0.16);
+      }
+    }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.72; }
-    .wrap { max-width:800px; margin:0 auto; padding:38px 20px 68px; }
-    .top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:26px; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:760px; margin:0 auto; padding:32px 18px 64px; }
+    .top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; }
     .top a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px; margin-bottom:18px; }
-    h1 { margin:0 0 8px; font-size:26px; }
-    h2 { margin:22px 0 8px; font-size:16.5px; color:#C7D2FE; }
-    p { color:#CBD5E1; font-size:14.5px; margin:0 0 10px; }
-    .cta { display:inline-block; margin-top:8px; padding:11px 18px; border-radius:12px; background:#4F46E5; color:#fff; text-decoration:none; font-weight:700; font-size:14px; }
+    .nav-links { display:flex; gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; margin-bottom:16px; }
+    h1 { margin:0 0 8px; font-size:24px; letter-spacing:-0.02em; }
+    h2 { margin:0 0 12px; font-size:18px; letter-spacing:-0.01em; }
+    h3 { margin:18px 0 6px; font-size:15px; color:var(--text); }
+    p, li { color:var(--muted); font-size:14.5px; margin:0 0 10px; }
+    p:last-child, ul:last-child { margin-bottom:0; }
+    ul { padding-left:18px; margin:0 0 10px; }
+    .cta { display:inline-block; margin-top:10px; padding:11px 18px; border-radius:11px; background:var(--accent); color:#FFFFFF; text-decoration:none; font-weight:600; font-size:14.5px; }
+    .license-item { padding:14px 0; border-top:1px solid var(--border); }
+    .license-item:first-of-type { border-top:none; padding-top:4px; }
+    .license-title { font-weight:600; color:var(--text); font-size:14.5px; margin-bottom:4px; }
+    .foot { text-align:center; margin-top:28px; color:var(--muted); font-size:12.5px; }
     a { color:var(--accent); }
   </style>
 </head>
 <body>
   <div class="wrap">
     <div class="top">
-      <a href="./">← XCapture Home</a>
-      <div>
-        <a href="./privacy.html" style="margin-right:14px;">Privacy 隐私政策</a>
-        <a href="./terms.html">Terms 使用条款</a>
+      <a href="./">← XCapture 小白文案提取</a>
+      <div class="nav-links">
+        <a href="./privacy.html">隐私政策 Privacy</a>
+        <a href="./terms.html">使用条款 Terms</a>
       </div>
     </div>
 
     <section class="card">
-      <h1>XCapture Support · 技术支持与常见问题</h1>
-      <p>Need help with offline AI models, video transcription, SRT export, or Pro subscriptions? We typically reply within 24 hours.</p>
-      <p>如遇离线 AI 模型下载、视频转文字、SRT 字幕导出或 Pro 会员恢复问题，欢迎随时邮件联系我们：</p>
-      <a class="cta" href="mailto:lhjyxxzy@gmail.com?subject=XCapture%202.0%20Support">Email Support · lhjyxxzy@gmail.com</a>
+      <h1>关于我们与技术支持 · About &amp; Support</h1>
+      <p><strong>XCapture（小白文案提取）</strong> 是一款专注于端侧本地处理的专业文案提取、实时录音转写与批量识图工具。所有音视频与文档识别均在您的 iPhone / iPad 本地完成，绝不上传至任何服务器。</p>
+      <p>Need help with offline voice packs, video transcription, SRT export, or Pro purchases? Contact our support team directly — we typically reply within 24 hours.</p>
+      <p>如遇离线语音包下载、视频转文字、SRT 字幕导出或 Pro 会员恢复问题，欢迎随时发送邮件联系支持：</p>
+      <a class="cta" href="mailto:lhjyxxzy@gmail.com?subject=XCapture%202.0%20Support">邮件联系支持 · lhjyxxzy@gmail.com</a>
     </section>
 
     <section class="card">
-      <h2>Q1: 离线 Whisper AI 模型下载慢怎么办？ / Slow AI model download?</h2>
-      <p>Open <strong>Engine &amp; Settings → Engine &amp; Whisper Models</strong> and switch the Model Download Server to <strong>HF-Mirror</strong> (recommended in mainland China) or <strong>Global (HuggingFace)</strong>. Once downloaded, transcription runs 100% offline forever.</p>
-      <p>请进入「引擎与设置 → 切换引擎与管理离线模型」，在页面底部将模型下载线路切换为 <strong>中国大陆加速源 (HF-Mirror)</strong>。模型仅需下载一次，之后永久完全离线运行。</p>
+      <h2>常见问题 · FAQ</h2>
 
-      <h2>Q2: 如何在不下载模型时立刻转文字？ / Can I transcribe without downloading a model?</h2>
-      <p>Yes! Switch to <strong>Apple Native Instant Engine</strong> in Engine Settings, or import any video directly before downloading a Whisper model — XCapture automatically runs Apple's chunked on-device recognizer with zero wait.</p>
+      <h3>Q1：离线语音识别包下载较慢怎么办？ / Slow offline voice pack download?</h3>
+      <p>进入应用内 <strong>「设置 → 离线语音识别包 → 下载设置」</strong>，切换「下载线路」为 <strong>中国大陆加速线路</strong> 或 <strong>国际默认线路</strong>。语音包仅需下载一次，完成后即可永久完全离线运行。</p>
 
-      <h2>Q3: 换手机或重装后如何恢复 Pro 会员？ / How to restore XCapture Pro?</h2>
-      <p>Open the Upgrade / Pro screen and tap <strong>Restore Purchases (恢复购买)</strong> while signed in with the same Apple ID.</p>
+      <h3>Q2：不下载语音包可以直接转文字吗？ / Can I transcribe immediately without downloading a pack?</h3>
+      <p>可以。在「离线语音识别」中切换为 <strong>系统极速识别</strong>，或在未下载离线包时直接导入视频，系统会自动启用内置极速识别模式。</p>
 
-      <h2>Q4: 从 1.x 旧版升级上来，以前提取的文案还在吗？ / Migrating legacy v1.x transcripts?</h2>
-      <p>Go to <strong>Engine &amp; Settings → Import Legacy v1.x Transcripts (导入 1.x 旧版历史文稿)</strong> to bring your older saved texts into the new 2.0 library.</p>
+      <h3>Q3：换机或重装后如何恢复 XCapture Pro？ / How to restore Pro purchases?</h3>
+      <p>请使用原购买时的 Apple ID 登录 App Store，在应用内升级 Pro 页面点击底部的 <strong>恢复购买 (Restore Purchases)</strong> 即可。</p>
+
+      <h3>Q4：如何找回 1.x 旧版本保存的历史文稿？ / Migrating legacy v1.x transcripts?</h3>
+      <p>前往 <strong>「设置 → 数据与缓存 → 导入 1.x 旧版文稿」</strong>，即可一键迁移旧版历史文案。</p>
     </section>
+
+    <section class="card" id="licenses">
+      <h2>底层引擎与开源许可披露 · Technology &amp; Open-Source Licenses</h2>
+      <p>本应用所有音视频转写与图片/PDF 文字识别均在设备本地运行（不上传音视频文件），底层基于以下原生系统框架与开源项目构建：</p>
+      <p>All speech transcription and OCR run 100% locally on your device using Apple Neural Engine, Apple Speech, Apple Vision, and the following open-source software:</p>
+
+      <div class="license-item">
+        <div class="license-title">OpenAI Whisper (MIT License)</div>
+        <p>Copyright (c) 2022 OpenAI. Open-source automatic speech recognition models licensed under the MIT License.</p>
+      </div>
+
+      <div class="license-item">
+        <div class="license-title">Argmax WhisperKit (MIT License)</div>
+        <p>Copyright (c) 2024 Argmax, Inc. On-device CoreML &amp; Apple Neural Engine inference runtime licensed under the MIT License.</p>
+      </div>
+
+      <div class="license-item">
+        <div class="license-title">Apple CoreML, Speech &amp; Vision Frameworks</div>
+        <p>Native iOS on-device speech recognition, layout-aware optical character recognition (OCR), and audio extraction frameworks.</p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      © 2026 Solo Peak · XCapture (App Store ID: 6462838980) · <a href="mailto:lhjyxxzy@gmail.com">lhjyxxzy@gmail.com</a>
+    </footer>
   </div>
 </body>
 </html>

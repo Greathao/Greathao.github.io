@@ -1,67 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>XCapture 2.0 · 小白文案提取 — Offline AI Video to Text &amp; OCR</title>
+  <title>XCapture · 小白文案提取 — Offline Video to Text, Subtitles &amp; OCR</title>
   <style>
-    :root { --bg:#0B0E18; --card:#13182A; --border:#232C47; --text:#F8FAFC; --muted:#94A3B8; --accent:#6366F1; --accent2:#8B5CF6; }
+    :root {
+      --bg:#F2F2F7; --card:#FFFFFF; --border:rgba(60,60,67,0.14);
+      --text:#111827; --muted:#6B7280; --accent:#2F66E8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:#000000; --card:#1C1C1E; --border:rgba(255,255,255,0.12);
+        --text:#F9FAFB; --muted:#9CA3AF; --accent:#5B92FF;
+      }
+    }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
-    .wrap { max-width:860px; margin:0 auto; padding:42px 22px 72px; }
-    .nav { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; margin-bottom:36px; }
-    .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px; color:var(--text); text-decoration:none; }
-    .dot { width:12px; height:12px; border-radius:4px; background:linear-gradient(135deg,var(--accent),var(--accent2)); }
-    .links { display:flex; gap:14px; flex-wrap:wrap; }
-    .links a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:600; }
-    .links a:hover { color:var(--text); }
-    .hero { background:linear-gradient(135deg,#1E1B4B 0%,#4F46E5 55%,#7C3AED 100%); border-radius:24px; padding:36px 28px; margin-bottom:26px; }
-    .badge { display:inline-block; font-size:11px; font-weight:800; letter-spacing:.08em; padding:5px 11px; border-radius:999px; background:rgba(255,255,255,.16); margin-bottom:14px; }
-    h1 { margin:0 0 10px; font-size:30px; line-height:1.25; }
-    .hero p { margin:0; color:rgba(255,255,255,.88); font-size:15.5px; max-width:650px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-bottom:26px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:20px; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.68; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:800px; margin:0 auto; padding:36px 18px 64px; }
+    .nav { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; margin-bottom:28px; }
+    .brand { font-weight:700; font-size:17px; color:var(--text); text-decoration:none; }
+    .links { display:flex; gap:16px; flex-wrap:wrap; }
+    .links a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:32px 26px; margin-bottom:16px; }
+    h1 { margin:0 0 10px; font-size:28px; line-height:1.25; letter-spacing:-0.02em; }
+    .hero p { margin:0 0 18px; color:var(--muted); font-size:15.5px; }
+    .cta { display:inline-block; padding:11px 18px; border-radius:11px; background:var(--accent); color:#FFFFFF; text-decoration:none; font-weight:600; font-size:14.5px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-bottom:24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; }
     .card h3 { margin:0 0 6px; font-size:16px; }
-    .card p { margin:0; color:var(--muted); font-size:13.5px; }
-    .foot { margin-top:34px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; }
-    .foot a { color:#C7D2FE; text-decoration:none; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    .foot { margin-top:28px; padding-top:16px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; }
+    .foot a { color:var(--accent); text-decoration:none; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <nav class="nav">
-      <a class="brand" href="./"><span class="dot"></span> XCapture · 小白文案提取</a>
+      <a class="brand" href="./">XCapture · 小白文案提取</a>
       <div class="links">
-        <a href="./support.html">Support 支持</a>
-        <a href="./privacy.html">Privacy 隐私政策</a>
-        <a href="./terms.html">Terms 使用条款</a>
+        <a href="./support.html">关于与支持 Support</a>
+        <a href="./privacy.html">隐私政策 Privacy</a>
+        <a href="./terms.html">使用条款 Terms</a>
       </div>
     </nav>
 
     <section class="hero">
-      <span class="badge">XCAPTURE 2.0 · 100% ON-DEVICE AI</span>
-      <h1>Offline Video to Text, Subtitles &amp; Batch OCR.<br/>离线视频转文字、SRT 字幕与批量识图。</h1>
-      <p>Powered by on-device Whisper AI CoreML and Apple Vision 2.0. Transcribe videos, screen recordings, voice notes, images, and PDFs directly on your iPhone — zero media uploaded to any server.</p>
+      <h1>离线视频转文字、SRT 字幕与批量识图。<br/>Offline Video to Text, Subtitles &amp; Batch OCR.</h1>
+      <p>所有音视频转写、后台录音与图片/PDF 文字识别均在您的 iPhone 本地完成，音视频绝不上传云端。</p>
+      <a class="cta" href="./support.html">查看技术支持与开源引擎披露</a>
     </section>
 
     <section class="grid">
       <div class="card">
-        <h3>Offline Whisper AI · 端侧离线 AI</h3>
-        <p>99 languages auto-detected with accurate timestamps. Handles long videos &amp; background music directly on Apple Neural Engine.</p>
+        <h3>离线高精度转写</h3>
+        <p>支持 99 种语种自动识别与长视频提取，本地运行，支持点字跳播与标准 SRT / WebVTT 字幕导出。</p>
       </div>
       <div class="card">
-        <h3>Synced Playback &amp; SRT · 点字跳播与字幕</h3>
-        <p>Tap any subtitle line to jump to that exact moment. Export clean TXT, SRT subtitles, Markdown, and multi-page PDF.</p>
+        <h3>后台与腕上录音</h3>
+        <p>支持锁屏常驻录音、灵动岛与桌面小组件实时状态显示，以及 Apple Watch 独立腕上录音同步。</p>
       </div>
       <div class="card">
-        <h3>Batch Vision 2.0 OCR · 批量识图与 PDF</h3>
-        <p>Scan up to 20 photos or multi-page PDFs offline while preserving natural paragraph layout across Chinese, English, Japanese &amp; more.</p>
+        <h3>批量识图与 PDF</h3>
+        <p>一次批量扫描多张照片或导入多页 PDF 文档，智能保留自然段落与换行排版。</p>
       </div>
     </section>
 
     <footer class="foot">
-      <span>© 2026 Solo Peak · XCapture (iOS App ID: 6462838980)</span>
-      <span>Contact: <a href="mailto:lhjyxxzy@gmail.com">lhjyxxzy@gmail.com</a></span>
+      <span>© 2026 Solo Peak · XCapture (App Store ID: 6462838980)</span>
+      <span><a href="./support.html#licenses">底层引擎与开源许可</a> · <a href="mailto:lhjyxxzy@gmail.com">lhjyxxzy@gmail.com</a></span>
     </footer>
   </div>
 </body>
